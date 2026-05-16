@@ -2,25 +2,27 @@
 
 💼 Especialista na Claro S/A  
 💻 Desenvolvedor Full Stack  
-☕ Apaixonado por Java  
 
 ---
 
 ## 🚀 Sobre mim
 
-Sou desenvolvedor full stack com foco em construção de sistemas escaláveis e eficientes.  
-Tenho experiência com diferentes stacks, escolhendo a melhor tecnologia de acordo com o tamanho e necessidade do projeto.
+Sou desenvolvedor full stack.  
+Tenho experiência com diferentes stacks, escolhendo a melhor tecnologia de acordo com o projeto.
 
 ---
 
 ## 🧠 Stack Principal
 
 ### 🔹 Pequenos projetos
+Backend:
 - Laravel
+- Symphony
 - React
 
 ### 🔹 Grandes projetos
 - Spring Boot
+- ASP NET
 - Angular
 
 ### 🔹 Microsserviços
@@ -52,19 +54,11 @@ Tenho experiência com diferentes stacks, escolhendo a melhor tecnologia de acor
 
 ---
 
-## ⚡ Curiosidades
-
-- Sempre buscando performance e simplicidade
-- Curto automatizar processos
-- Gosto de aprender novas tecnologias e aplicar na prática
-
----
-
 ## 📫 Contato
 
 Se quiser trocar ideia ou colaborar em algo:
 
-- 💼 LinkedIn: TODO 
+- 💼 LinkedIn: www.linkedin.com/in/robson-rodrigues-junior
 - 📧 Email: robson.rjunior34@outlook.com
 
 ---
